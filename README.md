@@ -38,6 +38,3 @@ Then open: http://127.0.0.1:8000/docs
 
 - Data is saved in `pasents.json` (simple file persistence)
 - Full validation is performed using Pydantic
-
-## ✅ GitHub
-Once pushed, you can share the repo link and include this README for anyone wanting to try it.
